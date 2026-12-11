@@ -1,0 +1,22 @@
+#app-container{
+    display: flex;
+    flex-direction: column;
+}
+
+#question-section{
+    height: 700px;
+    width: 1000px;
+    background-color: aquamarine;
+}
+
+#answer-section{
+    height: 300px;
+    width: 10000px;
+    background-color: blueviolet;
+}
+
+#feedback-section{
+    height: 300px;
+    width: 1000px;
+    background-color: brown;
+}
